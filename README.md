@@ -1,3 +1,23 @@
+# Todo application
+
+This branch (`dev`) is the finished app. Each user registers, logs in, and manages only their own lists and items. The app also has a profile page and optional due dates, including an overdue state.
+
+| What you can do | Where it lives |
+|-----------------|----------------|
+| Register, log in, log out, stay signed in | Feature 1 |
+| Create, rename, and delete lists | Feature 2 |
+| Add, complete, edit, and delete items | Feature 3 |
+| View and edit your profile | Feature 4 |
+| Set an optional due date and see overdue items | Feature 5 |
+
+Stack: Vue 3, Vuetify, Express, Sequelize, MySQL, Jest, and Vitest. Data for one user is not returned to another user.
+
+`main` is the class starter kit only. The working application is on `dev`, which is the default branch.
+
+How to run it is in [Getting started](#getting-started) below.
+
+---
+
 # OC CS Speckit
 
 **OC CS Speckit** is a Spec-Driven Development (SDD) kit: written specifications, Cursor rules, and living reference docs that drive incremental delivery with AI-assisted coding guardrails via [Cursor](https://cursor.com).
@@ -15,7 +35,7 @@ In traditional workflows, code often leads and documentation follows. SDD invert
 3. **Verify with tests** — each acceptance scenario maps to automated tests; code is not "done" until they pass.
 4. **Govern with rules** — `.cursor/rules/` encodes stack conventions so humans and AI assistants produce consistent output.
 
-This repository ships with **scaffolding only** (config, deploy scripts, test harness). Feature code is generated feature-by-feature from the spec files.
+On `dev`, Features 1 through 5 are implemented in `backend/` and `frontend/`. The starter kit on `main` keeps the specs and the empty scaffold so the app can be rebuilt from the feature files.
 
 ---
 
